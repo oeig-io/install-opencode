@@ -57,7 +57,7 @@ install-opencode/
 ├── install.sh              # Automated installation script
 ├── opencode.nix            # NixOS module (package, user, service)
 ├── README.md               # This file
-└── CLAUDE.md               # Technical guidance for Claude Code
+└── AGENTS.md               # AI-agent guidance
 ```
 
 ## Requirements
