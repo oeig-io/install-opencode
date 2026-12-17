@@ -67,10 +67,10 @@ journalctl -u opencode -f
 
 ## Container Deployment
 
-Container creation is handled by the `container-management` module:
+Container creation is handled by the `wi-container-management` module:
 
 ```bash
-# From container-management directory:
+# From wi-container-management directory:
 ./launch.sh configs/opencode.conf oc-01              # Create and install
 ./launch.sh configs/opencode.conf oc-01 --no-install  # Create only (for manual install)
 ```

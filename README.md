@@ -8,7 +8,7 @@ This repository automates OpenCode installation using a single-phase approach:
 
 1. **Phase 1 - NixOS Configuration** (`opencode.nix`): OpenCode package, opencode user, systemd service
 
-> **🔗 Reference**: See [github.com/oeig-io/container-management](https://github.com/oeig-io/container-management) for deployment standards and orchestration instructions.
+> **🔗 Reference**: See [github.com/oeig-io/wi-container-management](https://github.com/oeig-io/wi-container-management) for deployment standards and orchestration instructions.
 
 ## Access
 
@@ -67,10 +67,10 @@ install-opencode/
 
 ## Installation
 
-### Automated (via container-management)
+### Automated (via wi-container-management)
 
 ```bash
-# From container-management directory:
+# From wi-container-management directory:
 ./launch.sh configs/opencode.conf oc-01
 ```
 
@@ -85,5 +85,5 @@ cd /opt/opencode-install
 
 - [OpenCode Documentation](https://opencode.ai/docs/)
 - [OpenCode Web Interface](https://opencode.ai/docs/web/)
-- [github.com/oeig-io/container-management](https://github.com/oeig-io/container-management) - Deployment standards and orchestration
+- [github.com/oeig-io/wi-container-management](https://github.com/oeig-io/wi-container-management) - Deployment standards and orchestration
 - [NixOS Packages - opencode](https://search.nixos.org/packages?channel=unstable&show=opencode)
